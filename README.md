@@ -40,6 +40,11 @@
 | [`attachment-redirect.php`](mu-plugins/attachment-redirect.php) | **Страницы вложений** → 301 на запись, к которой прикреплён файл, или на сам файл | — |
 | [`lazy-content.php`](mu-plugins/lazy-content.php) | **Отложенная загрузка** всех картинок и iframe в тексте записи, кроме первой картинки, если у записи нет главного изображения | — |
 | [`clean-params.php`](mu-plugins/clean-params.php) | **Очистка адресов:** 301 на адрес без query-строки, если в ней есть неизвестные параметры (спам вида `/?ID=…`) | Фильтр `wps_clean_params_allowed` |
+| [`hide-users.php`](mu-plugins/hide-users.php) | **Скрывает логины:** закрывает для посторонних REST `/wp/v2/users`, `?author=N` и карту сайта пользователей. Заодно убирает форматы записей из карты сайта | `WPS_SITEMAP_KEEP_POST_FORMAT` |
+| [`disable-comments.php`](mu-plugins/disable-comments.php) | **Отключает комментарии** полностью: форма, прямые POST и XML-RPC | — |
+| [`legacy-shortcodes.php`](mu-plugins/legacy-shortcodes.php) | **Заглушки шорткодов** удалённых плагинов (WPBakery, Penci, BBSpoiler…): в статьях не печатаются `[vc_row]` и подобное | Фильтры `wps_legacy_shortcodes_wrap`, `wps_legacy_shortcodes_empty` |
+| [`zen-feed-fixes.php`](mu-plugins/zen-feed-fixes.php) | **Лента Дзена** (плагин Zen Feed): абсолютные адреса картинок, верный guid, по желанию — галочка «Отправить в Дзен» | `WPS_ZEN_OPT_IN`, `WPS_ZEN_EXCLUDE_META` |
+| [`joomla-legacy-urls.php`](mu-plugins/joomla-legacy-urls.php) | **После переезда с Joomla:** старые адреса статей → 301, прочие `?option=com_…` → 410, старый поиск → поиск WP | `WPS_JOOMLA_ID_META`, `WPS_JOOMLA_SEARCH_PATH`, фильтр `wps_joomla_keep_options` |
 
 ### Важно
 
@@ -68,6 +73,11 @@ Each file in [`mu-plugins/`](mu-plugins) is a standalone must-use plugin. Copy t
 | `attachment-redirect.php` | **Attachment pages** → 301 to the parent post or the file itself |
 | `lazy-content.php` | **Lazy-loads** all images and iframes in post content, except the first image when there is no featured image |
 | `clean-params.php` | **Strips unknown query parameters** with a 301 (spam like `/?ID=…`). Extend the allow-list via `wps_clean_params_allowed` before enabling on WooCommerce or multilingual sites |
+| `hide-users.php` | **Hides user logins** from REST `/wp/v2/users`, `?author=N` and the users sitemap; also drops post formats from the sitemap |
+| `disable-comments.php` | **Disables comments** completely: form, direct POSTs and XML-RPC |
+| `legacy-shortcodes.php` | **Stubs for shortcodes** of removed plugins (WPBakery, Penci, BBSpoiler…), extendable via filters |
+| `zen-feed-fixes.php` | **Yandex Zen feed** (Zen Feed plugin): absolute image URLs, proper guid, optional opt-in checkbox |
+| `joomla-legacy-urls.php` | **After a Joomla migration:** old article URLs → 301, other `?option=com_…` → 410, old search → WP search |
 
 ### License
 
