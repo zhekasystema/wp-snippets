@@ -3,7 +3,7 @@
  * Plugin Name: Hide user logins
  * Description: Закрывает для посторонних перечень пользователей: REST /wp/v2/users, адреса ?author=N и карту сайта пользователей. Всё это раскрывает логины для подбора паролей. Вошедшие в админку и REST-запросы с авторизацией работают как обычно. PHP 7.1+.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

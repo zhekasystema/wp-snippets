@@ -3,7 +3,7 @@
  * Plugin Name: Login limit
  * Description: После 5 неудачных входов с одного IP за 15 минут — пауза 15 минут. Действует на форму входа и XML-RPC. Без таблиц, на transient.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

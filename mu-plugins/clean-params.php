@@ -3,7 +3,7 @@
  * Plugin Name: Clean query params
  * Description: 301 на адрес без query-строки, если в ней есть неизвестные параметры (спам вида /?ID=2025-02-11/x.html, мусорные метки). Разрешённые параметры — фильтр wps_clean_params_allowed.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

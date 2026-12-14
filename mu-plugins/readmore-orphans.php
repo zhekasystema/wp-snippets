@@ -3,7 +3,7 @@
  * Plugin Name: Read more for orphan posts
  * Description: Блок «Читать далее» после текста записи со ссылками на статьи без входящих ссылок («сироты»). Как только на статью появляется ссылка из текста другой записи, она сама убирается из всех блоков (при сохранении записи и ежедневной сверкой). Карта — опция wps_readmore, журнал — wps_readmore_log.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

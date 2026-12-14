@@ -3,7 +3,7 @@
  * Plugin Name: Legacy shortcodes
  * Description: Заглушки для шорткодов удалённых плагинов и тем (WPBakery, Penci, BBSpoiler, AnyComment и др.), чтобы в статьях не печатались «[vc_row]», «[spoiler …]» и подобное. Текст записей в базе не меняется, даты не сдвигаются. PHP 7.1+.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

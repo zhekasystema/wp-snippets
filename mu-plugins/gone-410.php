@@ -3,7 +3,7 @@
  * Plugin Name: 410 Gone
  * Description: Отдаёт код 410 «Удалено навсегда» для заданных адресов. Поисковики убирают такие страницы из индекса быстрее, чем при 404. Список — в константе WPS_GONE_PATHS или фильтре wps_gone_paths.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

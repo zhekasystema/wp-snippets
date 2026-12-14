@@ -3,7 +3,7 @@
  * Plugin Name: Yoast reindex on scheduled publish
  * Description: Когда запись выходит по расписанию (future → publish), пересоздаёт её индексируемую запись Yoast SEO. Иначе canonical и og:url могут остаться вида ?p=ID. Заодно сбрасывает кэш страницы в Super Page Cache, если он есть.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

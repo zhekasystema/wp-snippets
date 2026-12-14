@@ -3,7 +3,7 @@
  * Plugin Name: Disable comments
  * Description: Полностью отключает комментарии и пинги: форма не выводится, прямые POST на wp-comments-post.php и методы XML-RPC для комментариев отклоняются. Старые комментарии в базе не удаляются. PHP 7.1+.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

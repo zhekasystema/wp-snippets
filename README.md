@@ -55,7 +55,7 @@
 
 ### Лицензия
 
-[GPL-2.0-or-later](LICENSE) © 2026 Evgeny Fed
+[GPL-2.0-or-later](LICENSE) © 2026 Евгений Федь
 
 ---
 
@@ -81,4 +81,4 @@ Each file in [`mu-plugins/`](mu-plugins) is a standalone must-use plugin. Copy t
 
 ### License
 
-[GPL-2.0-or-later](LICENSE) © 2026 Evgeny Fed
+[GPL-2.0-or-later](LICENSE) © 2026 Евгений Федь

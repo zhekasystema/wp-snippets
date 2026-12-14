@@ -3,7 +3,7 @@
  * Plugin Name: YARPP 16:9 thumbnails
  * Description: Похожие записи YARPP (вид «миниатюры»): картинки 16:9 (нарезка 285×160 и 570×320), на ПК две карточки на ширину колонки, на телефоне одна в строке.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

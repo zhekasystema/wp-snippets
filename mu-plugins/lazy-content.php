@@ -3,7 +3,7 @@
  * Plugin Name: Lazy content images
  * Description: Картинки и iframe в тексте записи грузятся отложенно (loading="lazy"). WordPress с версии 6.4 оставляет первые три картинки без отложенной загрузки; здесь отложены все, кроме первой, если у записи нет главной картинки (тогда первая может оказаться на первом экране).
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

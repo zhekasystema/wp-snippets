@@ -3,7 +3,7 @@
  * Plugin Name: Zen Feed fixes
  * Description: Правки ленты Дзена плагина Zen Feed (mihdan-mailru-pulse-feed): относительные адреса картинок и ссылок (/images/…) становятся абсолютными — Дзен принимает только их; guid записи — её постоянный адрес. По желанию — отбор статей галочкой «Отправить в Дзен» в редакторе.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later

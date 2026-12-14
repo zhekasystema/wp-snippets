@@ -3,7 +3,7 @@
  * Plugin Name: Joomla legacy URLs
  * Description: Для сайтов, переехавших с Joomla на WordPress: старые адреса статей ?option=com_content&view=article&id=N → 301 на статью WP, прочие ?option=com_… (мусор в индексе) → 410, старый поиск /poisk.html?searchword=… → поиск WP. Без этого WordPress отдаёт на такие адреса копию главной с кодом 200.
  * Version: 1.0.0
- * Author: Evgeny Fed
+ * Author: Евгений Федь
  * Author URI: https://github.com/zhekasystema
  * Plugin URI: https://github.com/zhekasystema/wp-snippets
  * License: GPL-2.0-or-later
